@@ -1,0 +1,8 @@
+backend/bin/
+backend/obj/
+backend/delivery.db
+backend/delivery.db-shm
+backend/delivery.db-wal
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
